@@ -4,8 +4,6 @@ let maxx, maxy;
 let screenh, screenw;
 let img1, img2;
 let oimg1, oimg2;
-
-// for animation
 const messages = [];
 
 // shortcuts for Math.

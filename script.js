@@ -5,8 +5,6 @@ let screenh, screenw;
 let img1, img2;
 let oimg1, oimg2;
 const messages = [];
-
-// shortcuts for Math.
 const mrandom = Math.random;
 const mfloor = Math.floor;
 const mround = Math.round;

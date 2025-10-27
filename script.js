@@ -1,6 +1,4 @@
-
-let canv, ctx; // canvas and context
-//            let maxx, maxy;   // canvas dimensions
+let canv, ctx; 
 let tr;
 let maxx, maxy;
 let screenh, screenw;
